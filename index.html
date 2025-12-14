@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComplaintApp - Anonymous Student Complaint Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>ComplaintApp</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#student">Student Portal</a></li>
+                <li><a href="#teacher">Teacher Portal</a></li>
+                <li><a href="#screenshots">Screenshots</a></li>
+                <li><a href="admin-portal.html" class="btn-admin">Admin Portal</a></li>
+                <li><a href="#download" class="btn-download">Download</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Anonymous Student Complaint Management System</h1>
+            <p>A secure platform for students to voice their concerns anonymously while enabling teachers to address issues effectively.</p>
+            <div class="hero-buttons">
+                <a href="#features" class="btn btn-primary">Explore Features</a>
+                <a href="#screenshots" class="btn btn-secondary">View Screenshots</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="screensorts/home_screen.png" alt="ComplaintApp Home Screen">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>Key Features</h2>
+            <p>Designed to create a safe and efficient complaint management ecosystem</p>
+        </div>
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-user-secret"></i>
+                </div>
+                <h3>Anonymous Complaints</h3>
+                <p>Students can submit complaints without revealing their identity, ensuring complete privacy and encouraging honest feedback.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-id-card"></i>
+                </div>
+                <h3>Unique Anonymous ID</h3>
+                <p>Each student receives a unique anonymous ID to track their complaints while maintaining complete anonymity.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Analytics Dashboard</h3>
+                <p>Comprehensive analytics for students to track complaint status and for teachers to monitor resolution progress.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-reply"></i>
+                </div>
+                <h3>Teacher Response System</h3>
+                <p>Teachers can view, manage, and respond to complaints efficiently with a dedicated admin portal.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h3>Secure Authentication</h3>
+                <p>Firebase-powered authentication ensures secure login for both students and teachers.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <h3>Real-time Notifications</h3>
+                <p>Get instant notifications when complaints are submitted or when teachers respond to your concerns.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Portal Section -->
+    <section id="student" class="portal-section student-portal">
+        <div class="section-header">
+            <h2>Student Portal</h2>
+            <p>A safe space for students to voice their concerns</p>
+        </div>
+        <div class="portal-content">
+            <div class="portal-features">
+                <div class="portal-feature">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Secure Login</h4>
+                        <p>Students can securely log in to access their personal complaint dashboard.</p>
+                    </div>
+                </div>
+                <div class="portal-feature">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Create Anonymous ID</h4>
+                        <p>Generate a unique anonymous ID that protects your identity while allowing complaint tracking.</p>
+                    </div>
+                </div>
+                <div class="portal-feature">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Submit Complaints</h4>
+                        <p>Easily submit complaints with detailed descriptions and categorization.</p>
+                    </div>
+                </div>
+                <div class="portal-feature">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Track Progress</h4>
+                        <p>Monitor the status of your complaints and view teacher responses.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="portal-screenshots">
+                <div class="screenshot-carousel" id="studentCarousel">
+                    <img src="screensorts/student_login_screen.png" alt="Student Login" class="active">
+                    <img src="screensorts/student_anonymous_id_crate.png" alt="Anonymous ID Creation">
+                    <img src="screensorts/student_complaint_subment_screen.png" alt="Submit Complaint">
+                    <img src="screensorts/my_complaetn_screen.png" alt="My Complaints">
+                    <img src="screensorts/student_complaint_details_screen.png" alt="Complaint Details">
+                    <img src="screensorts/student_analytics_screen.png" alt="Analytics">
+                </div>
+                <div class="carousel-dots" id="studentDots"></div>
+            </div>
+        </div>
+    </section>
+
+  
+  <!-- Teacher Portal Section -->
+    <section id="teacher" class="portal-section teacher-portal">
+        <div class="section-header">
+            <h2>Teacher/Admin Portal</h2>
+            <p>Efficiently manage and respond to student complaints</p>
+        </div>
+        <div class="portal-content reverse">
+            <div class="portal-screenshots">
+                <div class="screenshot-carousel" id="teacherCarousel">
+                    <img src="screensorts/teacher_login_screen.png" alt="Teacher Login" class="active">
+                    <img src="screensorts/teacher_registation_screen.png" alt="Teacher Registration">
+                    <img src="screensorts/teacher_registation_screen_2.png" alt="Teacher Registration Step 2">
+                    <img src="screensorts/teacher_home_screen.png" alt="Teacher Home">
+                    <img src="screensorts/teacher_alldata_screen.png" alt="All Complaints Data">
+                    <img src="screensorts/teacher_reply_screen.png" alt="Reply to Complaint">
+                    <img src="screensorts/teacher_reply_screen_2.png" alt="Reply Details">
+                </div>
+                <div class="carousel-dots" id="teacherDots"></div>
+            </div>
+            <div class="portal-features">
+                <div class="portal-feature">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Teacher Registration</h4>
+                        <p>Teachers register with verification to ensure only authorized personnel access the system.</p>
+                    </div>
+                </div>
+                <div class="portal-feature">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>View All Complaints</h4>
+                        <p>Access a comprehensive list of all student complaints with filtering options.</p>
+                    </div>
+                </div>
+                <div class="portal-feature">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Respond to Complaints</h4>
+                        <p>Provide detailed responses and updates to student complaints.</p>
+                    </div>
+                </div>
+                <div class="portal-feature">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Analytics & Reports</h4>
+                        <p>View analytics and generate reports on complaint trends and resolution rates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section id="screenshots" class="screenshots-section">
+        <div class="section-header">
+            <h2>App Screenshots</h2>
+            <p>Explore the complete user interface of ComplaintApp</p>
+        </div>
+        <div class="screenshots-gallery">
+            <div class="screenshot-item" onclick="openModal('screensorts/home_screen.png', 'Home Screen - Role Selection')">
+                <img src="screensorts/home_screen.png" alt="Home Screen">
+                <div class="screenshot-overlay">
+                    <span>Home Screen</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/student_login_screen.png', 'Student Login Screen')">
+                <img src="screensorts/student_login_screen.png" alt="Student Login">
+                <div class="screenshot-overlay">
+                    <span>Student Login</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/student_anonymous_id_crate.png', 'Anonymous ID Creation')">
+                <img src="screensorts/student_anonymous_id_crate.png" alt="Anonymous ID">
+                <div class="screenshot-overlay">
+                    <span>Anonymous ID</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/student_complaint_subment_screen.png', 'Submit Complaint Screen')">
+                <img src="screensorts/student_complaint_subment_screen.png" alt="Submit Complaint">
+                <div class="screenshot-overlay">
+                    <span>Submit Complaint</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/my_complaetn_screen.png', 'My Complaints List')">
+                <img src="screensorts/my_complaetn_screen.png" alt="My Complaints">
+                <div class="screenshot-overlay">
+                    <span>My Complaints</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/student_complaint_details_screen.png', 'Complaint Details View')">
+                <img src="screensorts/student_complaint_details_screen.png" alt="Complaint Details">
+                <div class="screenshot-overlay">
+                    <span>Complaint Details</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/student_analytics_screen.png', 'Student Analytics Dashboard')">
+                <img src="screensorts/student_analytics_screen.png" alt="Analytics">
+                <div class="screenshot-overlay">
+                    <span>Analytics</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/student_logout_screen.png', 'Logout Confirmation')">
+                <img src="screensorts/student_logout_screen.png" alt="Logout">
+                <div class="screenshot-overlay">
+                    <span>Logout</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/teacher_login_screen.png', 'Teacher Login Screen')">
+                <img src="screensorts/teacher_login_screen.png" alt="Teacher Login">
+                <div class="screenshot-overlay">
+                    <span>Teacher Login</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/teacher_registation_screen.png', 'Teacher Registration')">
+                <img src="screensorts/teacher_registation_screen.png" alt="Teacher Registration">
+                <div class="screenshot-overlay">
+                    <span>Teacher Registration</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/teacher_home_screen.png', 'Teacher Dashboard')">
+                <img src="screensorts/teacher_home_screen.png" alt="Teacher Home">
+                <div class="screenshot-overlay">
+                    <span>Teacher Dashboard</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/teacher_alldata_screen.png', 'All Complaints Data')">
+                <img src="screensorts/teacher_alldata_screen.png" alt="All Data">
+                <div class="screenshot-overlay">
+                    <span>All Complaints</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/teacher_reply_screen.png', 'Reply to Complaint')">
+                <img src="screensorts/teacher_reply_screen.png" alt="Reply Screen">
+                <div class="screenshot-overlay">
+                    <span>Reply Screen</span>
+                </div>
+            </div>
+            <div class="screenshot-item" onclick="openModal('screensorts/teacher_reply_screen_2.png', 'Reply Details')">
+                <img src="screensorts/teacher_reply_screen_2.png" alt="Reply Details">
+                <div class="screenshot-overlay">
+                    <span>Reply Details</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Admin Portal Section -->
+    <section id="admin-portal" class="admin-portal-section">
+        <div class="admin-portal-content">
+            <div class="admin-portal-text">
+                <h2><i class="fas fa-user-shield"></i> Admin Web Portal</h2>
+                <p>Access the comprehensive web-based admin dashboard to manage complaints, view analytics, handle admin registrations, and communicate with users.</p>
+                <ul class="admin-features-list">
+                    <li><i class="fas fa-check-circle"></i> Manage Admin Accounts</li>
+                    <li><i class="fas fa-check-circle"></i> View All Complaints</li>
+                    <li><i class="fas fa-check-circle"></i> Analytics Dashboard</li>
+                    <li><i class="fas fa-check-circle"></i> Real-time Chat Support</li>
+                    <li><i class="fas fa-check-circle"></i> Export Reports</li>
+                </ul>
+                <a href="admin-portal.html" class="btn btn-admin-large">
+                    <i class="fas fa-external-link-alt"></i> Open Admin Portal
+                </a>
+            </div>
+            <div class="admin-portal-preview">
+                <div class="browser-mockup">
+                    <div class="browser-header">
+                        <div class="browser-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="browser-url">web-portal-complaint.vercel.app</div>
+                    </div>
+                    <div class="browser-content">
+                        <div class="dashboard-preview">
+                            <div class="preview-card">
+                                <i class="fas fa-users"></i>
+                                <span>Admins</span>
+                            </div>
+                            <div class="preview-card">
+                                <i class="fas fa-clipboard-list"></i>
+                                <span>Complaints</span>
+                            </div>
+                            <div class="preview-card">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Analytics</span>
+                            </div>
+                            <div class="preview-card">
+                                <i class="fas fa-comments"></i>
+                                <span>Chats</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section id="tech" class="tech-section">
+        <div class="section-header">
+            <h2>Technology Stack</h2>
+            <p>Built with modern and reliable technologies</p>
+        </div>
+        <div class="tech-grid">
+            <div class="tech-item">
+                <i class="fab fa-android"></i>
+                <span>Android</span>
+            </div>
+            <div class="tech-item">
+                <i class="fab fa-java"></i>
+                <span>Java</span>
+            </div>
+            <div class="tech-item">
+                <i class="fas fa-fire"></i>
+                <span>Firebase</span>
+            </div>
+            <div class="tech-item">
+                <i class="fas fa-database"></i>
+                <span>Firestore</span>
+            </div>
+            <div class="tech-item">
+                <i class="fas fa-paint-brush"></i>
+                <span>Material Design</span>
+            </div>
+            <div class="tech-item">
+                <i class="fas fa-cogs"></i>
+                <span>Gradle</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download-section">
+        <div class="download-content">
+            <h2>Ready to Get Started?</h2>
+            <p>Download ComplaintApp and create a safer environment for student feedback</p>
+            <div id="release-info" class="release-info"></div>
+            <div class="download-buttons">
+                <a href="#" class="btn btn-download-large">
+                    <i class="fab fa-google-play"></i>
+                    <div>
+                        <span class="small">Get it on</span>
+                        <span class="large">Google Play</span>
+                    </div>
+                </a>
+                <a href="#" class="btn btn-apk" id="apk-download-btn">
+                    <i class="fab fa-android"></i>
+                    <div>
+                        <span class="small">Download</span>
+                        <span class="large">APK File</span>
+                    </div>
+                </a>
+            </div>
+            <p class="download-note" id="download-note">
+                <i class="fas fa-info-circle"></i>
+                <span>Checking for latest release...</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>ComplaintApp</span>
+                </div>
+                <p>Anonymous Student Complaint Management System - Creating a safe space for student voices.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#student">Student Portal</a></li>
+                    <li><a href="#teacher">Teacher Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:samyakkamble512@gmail.com"><i class="fas fa-envelope"></i> samyakkamble512@gmail.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://github.com/samyak2403" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ComplaintApp. All rights reserved. Developed by Samyak</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Screenshots -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
